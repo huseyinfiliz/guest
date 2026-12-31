@@ -1,28 +1,18 @@
-# Node
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Composer
-vendor/
+/vendor
 composer.lock
+composer.phar
+node_modules/
+vendor/
+package-lock.json
 
-# Build files
-js/node_modules/
-js/package-lock.json
-js/yarn.lock
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-storage/logs/
-
-# Config
-config.php
+tests/.phpunit.cache
+tests/.phpunit.result.cache
+/tests/integration/tmp
+flarum_test.sqlite*
+.vagrant
+.idea/*
+.vscode
+js/coverage-ts
+js/dist-typings/
