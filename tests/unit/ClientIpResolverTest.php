@@ -22,7 +22,7 @@ class ClientIpResolverTest extends TestCase
      */
     private function makeResolver(array $settings = []): ClientIpResolver
     {
-        $repo = new class($settings) implements SettingsRepositoryInterface {
+        $repo = new class ($settings) implements SettingsRepositoryInterface {
             /**
              * @param array<string, mixed> $values
              */

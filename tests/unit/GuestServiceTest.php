@@ -20,7 +20,7 @@ class GuestServiceTest extends TestCase
      */
     private function makeService(array $settings = []): GuestService
     {
-        $repo = new class($settings) implements SettingsRepositoryInterface {
+        $repo = new class ($settings) implements SettingsRepositoryInterface {
             /**
              * @param array<string, mixed> $values
              */
