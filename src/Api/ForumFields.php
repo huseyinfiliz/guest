@@ -12,7 +12,6 @@ namespace HuseyinFiliz\Guest\Api;
 use Flarum\Api\Schema;
 use Flarum\Extension\ExtensionManager;
 use HuseyinFiliz\Guest\GuestService;
-
 use Tobyz\JsonApiServer\Schema\Field\Field;
 
 class ForumFields

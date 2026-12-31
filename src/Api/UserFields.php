@@ -13,7 +13,6 @@ use Flarum\Api\Context;
 use Flarum\Api\Schema;
 use Flarum\User\User;
 use HuseyinFiliz\Guest\GuestService;
-
 use Tobyz\JsonApiServer\Schema\Field\Field;
 
 class UserFields
